@@ -1,0 +1,16 @@
+{
+  "shop": {"name": "Demo Shop", "ianaTimezone": "America/New_York", "currencyCode": "USD"},
+  "date": "2026-12-03",
+  "sample": [
+    {"name": "#1001", "createdAt": "2026-12-03T14:02:11Z", "cancelledAt": null, "displayFinancialStatus": "PAID", "displayFulfillmentStatus": "FULFILLED",
+     "totalPriceSet": {"shopMoney": {"amount": "48.00", "currencyCode": "USD"}}, "customer": {"displayName": "Ava Chen"},
+     "lineItems": {"nodes": [{"title": "Ceramic Mug", "quantity": 2}]}},
+    {"name": "#1002", "createdAt": "2026-12-03T15:40:00Z", "cancelledAt": null, "displayFinancialStatus": "PAID", "displayFulfillmentStatus": "UNFULFILLED",
+     "totalPriceSet": {"shopMoney": {"amount": "75.50", "currencyCode": "USD"}}, "customer": {"displayName": "Ben Ortiz"},
+     "lineItems": {"nodes": [{"title": "Linen Apron", "quantity": 1}, {"title": "Ceramic Mug", "quantity": 1}]}},
+    {"name": "#1003", "createdAt": "2026-12-03T17:15:30Z", "cancelledAt": "2026-12-03T18:00:00Z", "displayFinancialStatus": "REFUNDED", "displayFulfillmentStatus": "UNFULFILLED",
+     "totalPriceSet": {"shopMoney": {"amount": "20.00", "currencyCode": "USD"}}, "customer": null,
+     "lineItems": {"nodes": [{"title": "Tea Towel", "quantity": 2}]}}
+  ],
+  "expected_figures": {"order_count": "3", "total": "123.50"}
+}
